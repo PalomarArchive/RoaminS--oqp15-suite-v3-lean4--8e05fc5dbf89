@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "lean_root": "/content/math_work/fc_oqp15_matrix_cert_v3_work/lean_project",
+  "warm_mode": true,
+  "warm_cache_hit": false,
+  "sync_stats": {
+    "changed": 146,
+    "unchanged": 0,
+    "removed": 0
+  },
+  "targets": [],
+  "cache_get_rc": 0,
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "comparator_rc": 0,
+  "forbidden_hits": [],
+  "axioms_by_theorem": {
+    "OpenQuantumProblem15.purity_beyond_gurvits_barnum_1600x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.bp_two_largest_eig_sum_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.two_dip_appt_as_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.single_neg_bp_spectral_bound_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.single_neg_bp_nonneg_on_appt_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.conditional_purity_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.conditional_purity_max_entangled_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.bell_basis_separable_radii_3x3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.bell_basis_radii_sharp_3x3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.cyclic_strict_ppt_obstruction_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "bad_axioms": {},
+  "elapsed_seconds": 884.56
+}

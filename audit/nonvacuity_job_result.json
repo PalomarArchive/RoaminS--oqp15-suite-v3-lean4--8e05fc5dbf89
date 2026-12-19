@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "lean_root": "/content/math_work/fc_oqp15_matrix_cert_v3_work/lean_project",
+  "warm_mode": true,
+  "warm_cache_hit": true,
+  "sync_stats": {
+    "changed": 0,
+    "unchanged": 145,
+    "removed": 0
+  },
+  "targets": [],
+  "cache_get_rc": 0,
+  "lake_build_rc": 0,
+  "audit_check_rc": 0,
+  "comparator_rc": 0,
+  "forbidden_hits": [],
+  "axioms_by_theorem": {
+    "OpenQuantumProblem15.NonVacuity.witness_T1_purity_1600x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T2_bp_two_largest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T3_two_dip_as": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T4_single_neg_spectral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T5_single_neg_appt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T6_conditional_purity_all_dims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T7_conditional_purity_square_d3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T8_bell_radii_3x3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T9_bell_sharp_3x3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumProblem15.NonVacuity.witness_T10_cyclic_obstruction_d3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "bad_axioms": {},
+  "elapsed_seconds": 509.95
+}

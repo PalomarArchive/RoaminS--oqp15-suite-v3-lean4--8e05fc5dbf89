@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OpenQuantumProblem15.purity_beyond_gurvits_barnum_1600x",
+    "OpenQuantumProblem15.bp_two_largest_eig_sum_all_dims",
+    "OpenQuantumProblem15.two_dip_appt_as_all_dims",
+    "OpenQuantumProblem15.single_neg_bp_spectral_bound_all_dims",
+    "OpenQuantumProblem15.single_neg_bp_nonneg_on_appt_all_dims",
+    "OpenQuantumProblem15.conditional_purity_all_dims",
+    "OpenQuantumProblem15.conditional_purity_max_entangled_square",
+    "OpenQuantumProblem15.bell_basis_separable_radii_3x3",
+    "OpenQuantumProblem15.bell_basis_radii_sharp_3x3",
+    "OpenQuantumProblem15.cyclic_strict_ppt_obstruction_all_dims"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

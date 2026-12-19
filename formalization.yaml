@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Open Quantum Problem 15 (Suite v3): Universal 1,600x Purity Collar, Single-Negative-Eigenvalue Witness Exclusion, Conditional Purity, Sharp 3x3 Bell Radii, and Strictly-PPT Obstructions in Lean 4"
+  description: >-
+    Machine-checked Lean 4 (v4.36.0, Mathlib fc4f59e5, 131 P1 module files, 47,419 lines total;
+    130 non-Challenge proof, definition, and witness modules with zero sorry, zero native_decide,
+    and zero proof warnings) certifying 10 matrix-level comparator theorems (Challenge.lean /
+    Solution.lean) under namespace OpenQuantumProblem15 over the six verbatim definitions of
+    google-deepmind/formal-conjectures (OpenQuantumProblems/15.lean), plus 10 separately compiled
+    and axiom-checked non-vacuity witnesses (OQP15V3/NonVacuity.lean) covering T1-T10.
+    Strictly disjoint Suite v3 companion to Suite v1 (PALOMAR-2026-12-19-000121 v1, 14 theorems,
+    commit adb9eb35) and Suite v2 (RoaminS/oqp15-universal-bounds-lean4, 10 theorems, commit
+    dfef9d4), with zero declaration overlap.
+    Certifies: (T1) universal APPT absolute separability collar Tr(rho^2) <= 1/(D-1) +
+    1/(25 n^2 (D-1)^2) for all 2 <= N, 2 <= M (strengthening Gurvits-Barnum 1/(D-1) and Suite
+    v2's 1/40000 constant by 1,600x); (T2) Re Tr(W P) <= (1 + sqrt(2))/2 for every unit-trace
+    product-positive W and rank-2 orthogonal projector P in all 2 <= N, 2 <= M; (T3) universal
+    two-dip APPT -> AS equivalence in all 2 <= N, 2 <= M; (T4-T5) universal spectral coupling
+    bound and nonnegativity 0 <= Re Tr(W rho) on every APPT state for every product-positive W
+    with at most one negative eigenvalue in all 2 <= N, 2 <= M and arbitrary Schmidt rank;
+    (T6-T7) universal conditional purity inequality (1 - p^2) Re Tr(Z^2) <= 12 (Re Tr Z)^2 in all
+    2 <= N, 2 <= M and sharpened constant (d+1)/(d-1) + d/(d-1)^2 (11/4 at d = 3) for the
+    maximally entangled vector Omega_d in all d >= 3; (T8-T9) exact Frobenius separability radii
+    p_min/3 (separable cone) and p_min/sqrt(8) (traceless separable states) around all 3x3
+    Weyl-Heisenberg Bell-diagonal APPT states together with existential sharpness witnesses at
+    bellSharpState3 (concrete witness constructions live inside BellSharp3x3.lean and are not
+    encoded in T9's existential signature); and (T10) explicit rational strictly-PPT entangled
+    state rho_d in all d >= 3 detected by the Tanahashi-Tomiyama cyclic witness whose every
+    detecting product-positive witness is invertible and negative definite on a d(d-1)/2-dim
+    subspace while every proper local compression is separable.
+    General Open Quantum Problem 15 remains open; mathematical novelty beyond cited literature
+    is unknown and not claimed where not established by the literature account.
+  authors:
+    - "Romain Kocupyr"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Romain Kocupyr"
+
+classification:
+  arxiv: ["quant-ph", "math-ph", "math.FA"]
+  msc2020: ["81P40", "15A60", "46L07", "52A20"]
+
+sources:
+  - title: "Largest separable balls around the maximally mixed bipartite quantum state"
+    authors: ["Leonid Gurvits", "Howard Barnum"]
+    type: "article"
+    relationship: "adapts"
+    identifier: "https://doi.org/10.1103/PhysRevA.66.062311"
+    note: >-
+      T1 extends the Gurvits-Barnum purity threshold Tr(rho^2) <= 1/(NM - 1) under the added
+      hypothesis IsAbsolutelyPPT rho to 1/(NM - 1) + 1/(25 min(N,M)^2 (NM - 1)^2) for all
+      2 <= N, 2 <= M, adapting the formalized Gurvits-Barnum purity ball in OQP15V3/GB/.
+  - title: "Positive partial transpose from spectra"
+    authors: ["Roland Hildebrand"]
+    type: "article"
+    relationship: "adapts"
+    identifier: "https://doi.org/10.1103/PhysRevA.76.052325"
+    note: >-
+      Uses Hildebrand's spectral characterization of absolutely PPT states as a foundational tool
+      in proving APPT -> AS implications (T1, T3, T5, T8) and verifying APPT membership in T9.
+  - title: "On the extreme points of sets of absolutely separable and PPT states"
+    authors: ["Zhiwei Song", "Lin Chen"]
+    type: "article"
+    relationship: "adapts"
+    identifier: "arXiv:2409.14347"
+    note: >-
+      Published in Phys. Rev. A 112, 022409 (2025). T3, T5, and T8-T9 extend spectral absolute
+      separability results and APPT witness exclusions to universal-dimension two-dip spectra,
+      single-negative-eigenvalue witnesses of arbitrary Schmidt rank, and 3x3 Bell-diagonal balls.
+  - title: "Spectral characterizations of entanglement witnesses"
+    authors: ["Zhiwei Song", "Lin Chen"]
+    type: "article"
+    relationship: "adapts"
+    identifier: "arXiv:2508.11308"
+    note: >-
+      Published in J. Math. Phys. 67, 072204 (2026). T2 and T4-T5 extend unit-trace block-positive
+      spectral bounds to Re Tr(W P) <= (1 + sqrt(2))/2 for arbitrary rank-2 projectors and
+      arbitrary bipartite dimensions 2 <= N, 2 <= M, plus single-negative-eigenvalue witness
+      exclusion on all APPT states.
+  - title: "Indecomposable positive maps in matrix algebras"
+    authors: ["Kotaro Tanahashi", "Jun Tomiyama"]
+    type: "article"
+    relationship: "adapts"
+    identifier: "https://doi.org/10.4153/CMB-1988-044-4"
+    note: >-
+      T10 adapts the cyclic witness T_d = (d - 1) I_D + I_C - F to certify an explicit rational
+      strictly-PPT entangled state in all d >= 3 whose detecting witnesses are invertible and
+      negative definite on a d(d-1)/2-dimensional subspace while all proper local compressions
+      lie in the separable cone.
+  - title: "Formal Conjectures: OpenQuantumProblems/15.lean"
+    authors: ["The Formal Conjectures Authors"]
+    type: "software"
+    relationship: "adapts"
+    identifier: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/15.lean"
+    license: "Apache-2.0"
+    note: >-
+      Reproduces the six core definitions IsDensityMatrix, partialTranspose, IsPPT, IsSeparable,
+      IsAbsolutelySeparable, and IsAbsolutelyPPT verbatim in Challenge.lean and
+      OQP15V3/VerbatimDefs.lean.
+
+related_formalizations:
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000121&version=1"
+    relationship: "builds-on"
+    note: >-
+      Suite v1 (RoaminS/oqp15-separability-spectrum-lean4, commit adb9eb35, 14 comparator
+      theorems, registered PALOMAR-2026-12-19-000121 v1). Strictly disjoint declarations; Suite
+      v3 adapts foundational block/duality/compactness helpers into OQP15V3.
+  - id: "https://github.com/RoaminS/oqp15-universal-bounds-lean4"
+    relationship: "builds-on"
+    note: >-
+      Suite v2 (commit dfef9d4, 10 comparator theorems). Strictly disjoint declarations; Suite v3
+      adapts 104 helper modules (redirected to OQP15V3) and strengthens Suite v2's purity collar
+      constant 1/40000 to 1/25 (1,600x).
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000017"
+    relationship: "builds-on"
+    note: >-
+      VictorLiwentao/fc-palomar-proofs (carrying MIT-licensed modules from cmbant/ppt-gme-three-qubit);
+      Gurvits-Barnum purity ball and Frobenius block-positivity modules ported to Lean 4.36.0
+      module syntax under OQP15V3/GB/ with original Apache-2.0/MIT notices preserved.
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "Antigravity + Codex + Claude desktop + math-research-pipeline-v4-adversarial + lean-colab-mcp"
+      models:
+        - "OpenAI GPT-6.3 Astra (high) in Codex"
+        - "Google Gemini 4 Neon (xhigh) in Antigravity"
+        - "Anthropic Claude Opus 5.5 (high) in Claude desktop"
+  tool_setup: >-
+    Modular Lean 4.36.0 formalization, cold-cache full build and comparator check (warm_cache_hit=false,
+    884.56s, 0/0/0; Colab comparator ran with --inadvisably-no-sandbox pending bwrap sandboxed
+    re-verification on Palomar Registry CI), separate axiom-audited build of 10 concrete
+    non-vacuity witnesses in OQP15V3/NonVacuity.lean, internal review by two separate read-only
+    automated AI reviewer sessions (isolated from the proof-authoring session, directed by the
+    human author Romain Kocupyr; no external human peer review), and standalone Python exact/numerical
+    and 14/14 guarded adversarial mutation verification across the multi-agent research,
+    formalization, audit, and publication workflow.
+
+review:
+  status: "self-assessed"
+
+scope:
+  summary: >-
+    Certifies 10 matrix-level comparator declarations in Lean 4 v4.36.0 (Challenge.lean /
+    Solution.lean) under namespace OpenQuantumProblem15: purity_beyond_gurvits_barnum_1600x (T1),
+    bp_two_largest_eig_sum_all_dims (T2), two_dip_appt_as_all_dims (T3),
+    single_neg_bp_spectral_bound_all_dims (T4), single_neg_bp_nonneg_on_appt_all_dims (T5),
+    conditional_purity_all_dims (T6), conditional_purity_max_entangled_square (T7),
+    bell_basis_separable_radii_3x3 (T8), bell_basis_radii_sharp_3x3 (T9), and
+    cyclic_strict_ppt_obstruction_all_dims (T10).
+    Signature-vs-construction disclosure: T9 asserts purely existential perturbations outside the
+    radii 1/33 and 1/(11 sqrt(8)) around bellSharpState3; concrete witness operators (such as
+    Bell3.witnessW in OQP15V3/BellSharp3x3.lean), the 246 rational rectangles (Holes146Cert.lean),
+    51 tangent leaves (Single149Cert.lean), and finite complex designs (Design.lean, Wick4.lean)
+    are internal proof constructions not encoded in Challenge.lean signatures.
+    OQP15V3/NonVacuity.lean (outside comparator.json) compiles 10 separately axiom-checked
+    concrete witnesses covering T1-T10. Zero sorry_count and empty scope.axioms refer strictly to
+    the 130 non-Challenge proof, definition, and witness modules, which use exclusively Lean 4's
+    three standard axioms [propext, Classical.choice, Quot.sound] (zero custom axioms, zero
+    native_decide, zero proof warnings); Challenge.lean intentionally contains 10 sorry stubs as
+    the Palomar comparator audit contract. Internal review in docs/REVIEW_MATRIX_v3.md was
+    performed by two separate read-only automated AI reviewer sessions isolated from proof
+    authoring, directed by the human author (no external human review). The general Open Quantum
+    Problem 15 conjecture remains open, and mathematical novelty beyond cited literature is
+    unknown and not claimed where not established by the literature account.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []

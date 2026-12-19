@@ -1,0 +1,73 @@
+{
+  "title": "Open Quantum Problem 15 (Suite v3): Universal 1,600x Purity Collar, Single-Negative-Eigenvalue Witness Exclusion, Conditional Purity, Sharp 3x3 Bell Radii, and Strictly-PPT Obstructions in Lean 4",
+  "upload_type": "software",
+  "description": "Machine-checked Lean 4 (v4.36.0, Mathlib fc4f59e5, 131 P1 module files, 47,419 lines; 130 non-Challenge modules with zero sorry, zero native_decide, and zero proof warnings) certifying 10 matrix-level comparator theorems under namespace OpenQuantumProblem15 over the six verbatim definitions of google-deepmind/formal-conjectures (OpenQuantumProblems/15.lean), plus 10 separately axiom-checked non-vacuity witnesses (OQP15V3/NonVacuity.lean). Strictly disjoint Suite v3 companion to Suite v1 (PALOMAR-2026-12-19-000121 v1, 14 theorems) and Suite v2 (RoaminS/oqp15-universal-bounds-lean4, 10 theorems). Certifies: universal 1,600x wider APPT purity collar 1/(D-1) + 1/(25 n^2 (D-1)^2) in all N, M >= 2; universal rank-2 block-positive eigenvalue-sum bound (1+sqrt(2))/2 and two-dip APPT->AS equivalence; universal exclusion of single-negative-eigenvalue entanglement witnesses on APPT states in all dimensions and arbitrary Schmidt rank; universal conditional purity bounds ((1-p^2)Tr(Z^2) <= 12(Tr Z)^2 and sharpened square bound 11/4 at d=3); sharp 3x3 Bell-diagonal Frobenius radii p_min/3 and p_min/sqrt(8); and explicit rational strictly-PPT entangled obstructions in all d >= 3 requiring d(d-1)/2-dimensional witness negativity while all proper local compressions are separable. General Open Quantum Problem 15 remains open.",
+  "creators": [
+    {
+      "name": "Kocupyr, Romain",
+      "orcid": "0009-0004-3798-8232"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Mathlib",
+    "Palomar Registry",
+    "Open Quantum Problem 15",
+    "absolute separability",
+    "absolutely PPT",
+    "entanglement witnesses",
+    "Gurvits-Barnum ball",
+    "Bell-diagonal states",
+    "quant-ph",
+    "math-ph",
+    "math.FA"
+  ],
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000121&version=1",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/RoaminS/oqp15-universal-bounds-lean4",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.1103/PhysRevA.66.062311",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.1103/PhysRevA.76.052325",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:2409.14347",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:2508.11308",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.4153/CMB-1988-044-4",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "frontier-target-contract/v3",
+  "created_at_utc": "2026-12-17T11:40:00Z",
+  "problem_id": "oqp15_matrix_cert_v3",
+  "title": "Universal Matrix-Level Lean 4.36.0 Certification of OQP 15 v40–v158 Breakthroughs (1,600x Wider Universal Purity Collar, Universal Top-2 BP Bound & Single-Negative-Eigenvalue Exclusion, Conditional Purity Bounds, Sharp 3x3 Bell-Basis Radii, and Universal d(d-1)/2 Strictly-PPT Obstruction)",
+  "mode": "matrix_level_certification",
+  "primary_theorems": [
+    "OpenQuantumProblem15.purity_beyond_gurvits_barnum_1600x",
+    "OpenQuantumProblem15.bp_two_largest_eig_sum_all_dims",
+    "OpenQuantumProblem15.two_dip_appt_as_all_dims",
+    "OpenQuantumProblem15.single_neg_bp_spectral_bound_all_dims",
+    "OpenQuantumProblem15.single_neg_bp_nonneg_on_appt_all_dims",
+    "OpenQuantumProblem15.conditional_purity_all_dims",
+    "OpenQuantumProblem15.conditional_purity_max_entangled_square",
+    "OpenQuantumProblem15.bell_basis_separable_radii_3x3",
+    "OpenQuantumProblem15.bell_basis_radii_sharp_3x3",
+    "OpenQuantumProblem15.cyclic_strict_ppt_obstruction_all_dims"
+  ],
+  "source_references": {
+    "verbatim_definitions": "google-deepmind/formal-conjectures/FormalConjectures/OpenQuantumProblems/15.lean",
+    "v1_certified_repo": "workspace/oqp15-separability-spectrum-lean4 (commit adb9eb35b73ed97aa45f2158b6495ff09cd5baf9, hexagon:2612.02322v1, 14/14)",
+    "v2_certified_repo": "workspace/oqp15-universal-bounds-lean4 (10/10, 0/0/0)",
+    "discovery_notes_readonly": "workspace/math-research-pipeline/runs/fc_oqp15_sep_spectrum_v1_work/work_notes"
+  },
+  "anti_retreat_policy": {
+    "allow_fallback_only_victory": false,
+    "require_module_p1": true,
+    "forbid_by_omega_in_sealed_signatures": true,
+    "forbid_reserved_unicode_binders": true,
+    "forbid_chained_nat_sub_in_challenge": true,
+    "require_zero_warnings_in_proofs": true,
+    "forbid_native_decide": true,
+    "require_nonvacuity_module": true,
+    "require_trust_md": true,
+    "require_double_adversarial_review": true,
+    "require_palomar_signature_vs_construction_hygiene": true
+  }
+}

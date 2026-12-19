@@ -1,0 +1,45 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Open Quantum Problem 15 (Suite v3): Universal 1,600x Purity Collar, Single-Negative-Eigenvalue Witness Exclusion, Conditional Purity, Sharp 3x3 Bell Radii, and Strictly-PPT Obstructions in Lean 4",
+  "description": "Machine-checked Lean 4 (v4.36.0, Mathlib fc4f59e5, 131 P1 module files, 47,419 lines; 130 non-Challenge modules with zero sorry, zero native_decide, and zero proof warnings) certifying 10 matrix-level comparator theorems under namespace OpenQuantumProblem15 over the six verbatim definitions of google-deepmind/formal-conjectures (OpenQuantumProblems/15.lean), plus 10 separately axiom-checked non-vacuity witnesses (OQP15V3/NonVacuity.lean). Strictly disjoint Suite v3 companion to Suite v1 (PALOMAR-2026-12-19-000121 v1, 14 theorems) and Suite v2 (RoaminS/oqp15-universal-bounds-lean4, 10 theorems). Certifies: universal 1,600x wider APPT purity collar 1/(D-1) + 1/(25 n^2 (D-1)^2) in all N, M >= 2; universal rank-2 block-positive eigenvalue-sum bound (1+sqrt(2))/2 and two-dip APPT->AS equivalence; universal exclusion of single-negative-eigenvalue entanglement witnesses on APPT states in all dimensions and arbitrary Schmidt rank; universal conditional purity bounds ((1-p^2)Tr(Z^2) <= 12(Tr Z)^2 and sharpened square bound 11/4 at d=3); sharp 3x3 Bell-diagonal Frobenius radii p_min/3 and p_min/sqrt(8); and explicit rational strictly-PPT entangled obstructions in all d >= 3 requiring d(d-1)/2-dimensional witness negativity while all proper local compressions are separable. General Open Quantum Problem 15 remains open.",
+  "version": "v1.0.0",
+  "datePublished": "2026-12-19",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "leanprover/lean4:v4.36.0",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Romain",
+      "familyName": "Kocupyr",
+      "@id": "https://orcid.org/0009-0004-3798-8232"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Mathlib",
+    "Palomar Registry",
+    "Open Quantum Problem 15",
+    "absolute separability",
+    "absolutely PPT",
+    "entanglement witnesses",
+    "Gurvits-Barnum ball",
+    "Bell-diagonal states",
+    "quant-ph",
+    "math-ph",
+    "math.FA"
+  ],
+  "developmentStatus": "active",
+  "codeRepository": "https://github.com/RoaminS/oqp15-suite-v3-lean4",
+  "url": "https://github.com/RoaminS/oqp15-suite-v3-lean4",
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "name": "Comparator-checked Lean 4 formalization (10 theorems + 10 non-vacuity witnesses)",
+    "url": "https://github.com/RoaminS/oqp15-suite-v3-lean4/blob/main/docs/PROOF_MATRIX_v3.md"
+  }
+}

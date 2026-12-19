@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you use or cite this Lean 4 formalization, please cite it using the metadata
+  below.
+type: software
+title: "Open Quantum Problem 15 (Suite v3): Universal 1,600x Purity Collar, Single-Negative-Eigenvalue Witness Exclusion, Conditional Purity, Sharp 3x3 Bell Radii, and Strictly-PPT Obstructions in Lean 4"
+authors:
+- family-names: Kocupyr
+  given-names: Romain
+  orcid: https://orcid.org/0009-0004-3798-8232
+license: Apache-2.0
+date-released: '2026-12-19'
+keywords:
+- Lean 4
+- formal verification
+- Mathlib
+- Palomar Registry
+- Open Quantum Problem 15
+- absolute separability
+- absolutely PPT
+- entanglement witnesses
+- Gurvits-Barnum ball
+- Bell-diagonal states
+- quant-ph
+- math-ph
+- math.FA
+version: v1.0.0
+repository-code: https://github.com/RoaminS/oqp15-suite-v3-lean4
+url: https://github.com/RoaminS/oqp15-suite-v3-lean4
