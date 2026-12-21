@@ -110,7 +110,7 @@ related_formalizations:
   - id: "https://github.com/RoaminS/oqp15-universal-bounds-lean4"
     relationship: "builds-on"
     note: >-
-      Suite v2 (commit dfef9d4, 10 comparator theorems). Strictly disjoint declarations; Suite v3
+      Suite v2 (commit 2b24537, 10 comparator theorems). Strictly disjoint declarations; Suite v3
       adapts 104 helper modules (redirected to OQP15V3) and strengthens Suite v2's purity collar
       constant 1/40000 to 1/25 (1,600x).
   - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000017"
