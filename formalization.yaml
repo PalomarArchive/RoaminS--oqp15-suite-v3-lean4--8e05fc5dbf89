@@ -11,8 +11,8 @@ project:
     google-deepmind/formal-conjectures (OpenQuantumProblems/15.lean), plus 10 separately compiled
     and axiom-checked non-vacuity witnesses (OQP15V3/NonVacuity.lean) covering T1-T10.
     Strictly disjoint Suite v3 companion to Suite v1 (PALOMAR-2026-12-19-000121 v1, 14 theorems,
-    commit adb9eb35) and Suite v2 (RoaminS/oqp15-universal-bounds-lean4, 10 theorems, commit
-    dfef9d4), with zero declaration overlap.
+    commit adb9eb35) and Suite v2 (PALOMAR-2026-12-22-000028 v1, RoaminS/oqp15-universal-bounds-lean4,
+    10 theorems, commit 2158497), with zero declaration overlap.
     Certifies: (T1) universal APPT absolute separability collar Tr(rho^2) <= 1/(D-1) +
     1/(25 n^2 (D-1)^2) for all 2 <= N, 2 <= M (strengthening Gurvits-Barnum 1/(D-1) and Suite
     v2's 1/40000 constant by 1,600x); (T2) Re Tr(W P) <= (1 + sqrt(2))/2 for every unit-trace
@@ -107,11 +107,12 @@ related_formalizations:
       Suite v1 (RoaminS/oqp15-separability-spectrum-lean4, commit adb9eb35, 14 comparator
       theorems, registered PALOMAR-2026-12-19-000121 v1). Strictly disjoint declarations; Suite
       v3 adapts foundational block/duality/compactness helpers into OQP15V3.
-  - id: "https://github.com/RoaminS/oqp15-universal-bounds-lean4"
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000028&version=1"
     relationship: "builds-on"
     note: >-
-      Suite v2 (commit 2b24537, 10 comparator theorems). Strictly disjoint declarations; Suite v3
-      adapts 104 helper modules (redirected to OQP15V3) and strengthens Suite v2's purity collar
+      Suite v2 (RoaminS/oqp15-universal-bounds-lean4, commit 2158497, 10 comparator theorems,
+      registered PALOMAR-2026-12-22-000028 v1). Strictly disjoint declarations; Suite v3 adapts
+      104 helper modules (redirected to OQP15V3) and strengthens Suite v2's purity collar
       constant 1/40000 to 1/25 (1,600x).
   - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000017"
     relationship: "builds-on"
