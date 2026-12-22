@@ -120,6 +120,12 @@ related_formalizations:
       VictorLiwentao/fc-palomar-proofs (carrying MIT-licensed modules from cmbant/ppt-gme-three-qubit);
       Gurvits-Barnum purity ball and Frobenius block-positivity modules ported to Lean 4.36.0
       module syntax under OQP15V3/GB/ with original Apache-2.0/MIT notices preserved.
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Supplies the problem formulation and the six verbatim OpenQuantumProblem15 Lean definitions
+      (IsDensityMatrix, partialTranspose, IsPPT, IsSeparable, IsAbsolutelySeparable,
+      IsAbsolutelyPPT) from FormalConjectures/OpenQuantumProblems/15.lean (Apache-2.0).
 
 automation:
   methods:
