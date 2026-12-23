@@ -110,7 +110,7 @@ noncomputable def cyclicTanahashiWitness (d : ℕ) : Matrix (Fin d × Fin d) (Fi
   (((d : ℝ) - 1 : ℝ) : ℂ) • cyclicDiagProj d + cyclicShiftProj d - flipOp d
 
 /-- Unnormalized explicit rational strictly-PPT entangled matrix `S_d = R_d + d^{-40 d} Y_d`
-(PROOF_v143 §2) on `ℂ^d ⊗ ℂ^d`, with closed-form fifth-root phase sum `R_d` (weight `5^{d-1}` on
+on `ℂ^d ⊗ ℂ^d`, with closed-form fifth-root phase sum `R_d` (weight `5^{d-1}` on
 diagonal axes and each unordered `{ij, ji}` pair block, plus `I_B`). -/
 noncomputable def cyclicObstructionUnnorm (d : ℕ) : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ :=
   let R_d : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ :=
@@ -130,7 +130,7 @@ noncomputable def cyclicObstructionState (d : ℕ) : Matrix (Fin d × Fin d) (Fi
 
 /-! ## Flagship Matrix-Level Theorems (OQP 15 v40–v158 Suite v3 · 10 Sealed Comparator Targets) -/
 
-/-- 1. Universal 1,600x Wider Purity Collar Beyond Gurvits–Barnum (PROOF_v158):
+/-- 1. Universal 1,600x Wider APPT Purity Collar Beyond Gurvits–Barnum:
 for all `2 ≤ N`, `2 ≤ M` with `n = min N M` and `D = N * M`, every APPT density matrix `ρ` on
 `ℂ^N ⊗ ℂ^M` satisfying `Tr(ρ²) ≤ 1/(D - 1) + 1/(25 n² (D - 1)²)` is absolutely separable
 (strengthening our Suite v2 constant `1/40000` by a factor of `1600`). -/
@@ -144,9 +144,11 @@ theorem purity_beyond_gurvits_barnum_1600x
     IsAbsolutelySeparable ρ := by
   sorry
 
-/-- 2. Sharp Universal Bound on the Sum of the Two Largest Eigenvalues of Any Block-Positive
-Operator (PROOF_v148): for all `2 ≤ N`, `2 ≤ M`, every unit-trace product-positive operator `W` on
-`ℂ^N ⊗ ℂ^M`, and every rank-2 orthogonal projector `P`, we have `Re Tr(W P) ≤ (1 + √2) / 2`. -/
+/-- 2. Universal Upper Bound on the Sum of the Two Largest Eigenvalues of Any Block-Positive
+Operator: for all `2 ≤ N`, `2 ≤ M`, every unit-trace product-positive operator `W` on
+`ℂ^N ⊗ ℂ^M`, and every rank-2 orthogonal projector `P`, we have `Re Tr(W P) ≤ (1 + √2) / 2`.
+(Comparator checks this universal upper bound; any sharpness argument is separate from the
+current Comparator selection.) -/
 theorem bp_two_largest_eig_sum_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (W : Matrix (Fin N × Fin M) (Fin N × Fin M) ℂ)
@@ -156,7 +158,7 @@ theorem bp_two_largest_eig_sum_all_dims
     (W * P).trace.re ≤ (1 + Real.sqrt 2) / 2 := by
   sorry
 
-/-- 3. Universal Two-Dip Absolute Separability in All Bipartite Dimensions (PROOF_v148 & v145):
+/-- 3. Universal Two-Dip Absolute Separability in All Bipartite Dimensions:
 for all `2 ≤ N`, `2 ≤ M`, every APPT diagonal density matrix whose spectrum consists of `NM - 2`
 equal top weights `u > 0` and two lower weights `0 ≤ w₁, w₂ ≤ u` is absolutely separable. -/
 theorem two_dip_appt_as_all_dims
@@ -175,7 +177,7 @@ theorem two_dip_appt_as_all_dims
   sorry
 
 /-- 4. Universal Spectral Coupling Bound for Block-Positive Operators With At Most One Negative
-Eigenvalue (PROOF_v149 §1): for all `2 ≤ N`, `2 ≤ M`, every unit-trace product-positive `W` with at
+Eigenvalue: for all `2 ≤ N`, `2 ≤ M`, every unit-trace product-positive `W` with at
 most one negative eigenvalue `-n` (eigenpair `W z = -n z`, `W + n |z⟩⟨z| ⪰ 0`, or `n = 0` when
 `W ⪰ 0`), every rank-2 orthogonal projector `P`, and every `t ∈ [√2 - 1, 1]`, we have
 `(1 - t²) Re Tr(W P) + (2 t + t² - 1) n ≤ 1`. -/
@@ -194,7 +196,7 @@ theorem single_neg_bp_spectral_bound_all_dims
   sorry
 
 /-- 5. Universal Exclusion of All Single-Negative-Eigenvalue Entanglement Witnesses on APPT States
-in All Dimensions and Arbitrary Schmidt Rank (PROOF_v149): for all `2 ≤ N`, `2 ≤ M`, every
+in All Dimensions and Arbitrary Schmidt Rank: for all `2 ≤ N`, `2 ≤ M`, every
 product-positive `W` on `ℂ^N ⊗ ℂ^M` with at most one strictly negative eigenvalue satisfies
 `0 ≤ Re Tr(W ρ)` for every APPT density matrix `ρ`. -/
 theorem single_neg_bp_nonneg_on_appt_all_dims
@@ -207,10 +209,10 @@ theorem single_neg_bp_nonneg_on_appt_all_dims
     0 ≤ (W * ρ).trace.re := by
   sorry
 
-/-- 6. Universal Conditional Purity Inequality in All Rectangular Dimensions (PROOF_v40 §§1–3):
-for all `2 ≤ N`, `2 ≤ M`, any unit vector `ψ` whose maximal product overlap squared is at most
-`p < 1`, and any Hermitian `Z` with `Z ψ = 0` that is nonnegative on all product vectors orthogonal
-to `ψ`, we have `(1 - p²) Re Tr(Z²) ≤ 12 (Re Tr Z)²`. -/
+/-- 6. Universal Conditional Purity Inequality in All Rectangular Dimensions (developed for this
+project): for all `2 ≤ N`, `2 ≤ M`, any unit vector `ψ` whose maximal product overlap squared is
+at most `p < 1`, and any Hermitian `Z` with `Z ψ = 0` that is nonnegative on all product vectors
+orthogonal to `ψ`, we have `(1 - p²) Re Tr(Z²) ≤ 12 (Re Tr Z)²`. -/
 theorem conditional_purity_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (psi : Fin N × Fin M → ℂ) (hpsi : (star psi ⬝ᵥ psi).re = 1)
@@ -227,9 +229,10 @@ theorem conditional_purity_all_dims
     (1 - p ^ 2) * (Z * Z).trace.re ≤ 12 * (Z.trace.re) ^ 2 := by
   sorry
 
-/-- 7. Sharp Conditional Purity Constant for the Maximally Entangled Vector in All Square Dimensions
-`d ≥ 3` (PROOF_v40 §4, yielding `11/4` at `d = 3`): for any Hermitian `Z` annihilating `Ω_d` and
-nonnegative on product vectors orthogonal to `Ω_d`,
+/-- 7. Strengthened Conditional Purity Upper Bound for the Maximally Entangled Vector in All
+Square Dimensions `d ≥ 3` (developed for this project, evaluating to `11/4` at `d = 3`; Comparator
+checks this upper bound only and does not assert optimality): for any Hermitian `Z` annihilating
+`Ω_d` and nonnegative on product vectors orthogonal to `Ω_d`,
 `Re Tr(Z²) ≤ ((d + 1)/(d - 1) + d/(d - 1)²) (Re Tr Z)²`. -/
 theorem conditional_purity_max_entangled_square
     (d : ℕ) (hd : 3 ≤ d)
@@ -243,11 +246,12 @@ theorem conditional_purity_max_entangled_square
       (((d : ℝ) + 1) / ((d : ℝ) - 1) + (d : ℝ) / ((d : ℝ) - 1) ^ 2) * (Z.trace.re) ^ 2 := by
   sorry
 
-/-- 8. Exact Frobenius Separability Radii Around Standard Weyl–Heisenberg Bell-Basis APPT States in
-`3 × 3` (PROOF_v77 §§1 & 3): for every Bell-diagonal APPT density matrix `K = bellDiagOp3 p` with
-minimum weight `p_min ≥ 0`, the Hermitian Frobenius ball of radius `p_min / 3` lies in the
+/-- 8. Uniform Frobenius Separability Lower-Bound Radii Around Standard Weyl–Heisenberg Bell-Basis
+APPT States in `3 × 3`: for every eligible Bell-diagonal APPT density matrix `K = bellDiagOp3 p`
+with minimum weight `p_min ≥ 0`, the Hermitian Frobenius ball of radius `p_min / 3` lies in the
 separable cone, and the traceless Hermitian Frobenius ball of radius `p_min / √8` consists of
-separable states. -/
+separable states. (Uniform class-wide lower-bound guarantees; sharpness is established specifically
+at `bellSharpState3` by `bell_basis_radii_sharp_3x3`.) -/
 theorem bell_basis_separable_radii_3x3
     (p : Fin 3 × Fin 3 → ℝ) (p_min : ℝ)
     (hpmin0 : 0 ≤ p_min) (hpmin : ∀ i, p_min ≤ p i)
@@ -260,10 +264,10 @@ theorem bell_basis_separable_radii_3x3
       IsSeparable (bellDiagOp3 p + E)) := by
   sorry
 
-/-- 9. Sharpness of Both Bell-Basis Radii `p_min / 3` and `p_min / √8` in `3 × 3` (PROOF_v77 §§2–3):
-the Bell-diagonal state `bellSharpState3 = (I + 2 |B_{0,0}⟩⟨B_{0,0}|) / 11` is APPT (`p_min = 1/11`),
-yet for every radius `1/33 < r < 1/11` there exists a Hermitian perturbation of Frobenius norm `r`
-leaving the separable cone while remaining positive semidefinite, and for every
+/-- 9. Sharpness of Both Bell-Basis Radii `p_min / 3` and `p_min / √8` at `bellSharpState3` in
+`3 × 3`: the Bell-diagonal state `bellSharpState3 = (I + 2 |B_{0,0}⟩⟨B_{0,0}|) / 11` is APPT
+(`p_min = 1/11`), yet for every radius `1/33 < r < 1/11` there exists a Hermitian perturbation of
+Frobenius norm `r` leaving the separable cone while remaining positive semidefinite, and for every
 `1/(11√8) < r < 1/11` there exists a traceless Hermitian perturbation of Frobenius norm `r`
 producing an entangled density matrix. -/
 theorem bell_basis_radii_sharp_3x3 :
@@ -279,8 +283,8 @@ theorem bell_basis_radii_sharp_3x3 :
         IsDensityMatrix (bellSharpState3 + E) ∧ ¬ IsSeparable (bellSharpState3 + E)) := by
   sorry
 
-/-- 10. Universal Quadratic Strictly-PPT Entanglement Obstruction in All Square Dimensions `d ≥ 3`
-(PROOF_v143 §§1–4): the explicit rational state `ρ_d = cyclicObstructionState d` on `ℂ^d ⊗ ℂ^d` is
+/-- 10. Universal Quadratic Strictly-PPT Entanglement Obstruction in All Square Dimensions `d ≥ 3`:
+the explicit rational state `ρ_d = cyclicObstructionState d` on `ℂ^d ⊗ ℂ^d` is
 strictly PPT (`ρ_d ≻ 0` and `ρ_d^Γ ≻ 0`), entangled (detected by `cyclicTanahashiWitness d`),
 every product-positive witness `V` detecting `ρ_d` is invertible and strictly negative definite on
 a `d(d-1)/2`-dimensional subspace, and every proper local compression `(P_A ⊗ P_B) ρ_d (P_A ⊗ P_B)`

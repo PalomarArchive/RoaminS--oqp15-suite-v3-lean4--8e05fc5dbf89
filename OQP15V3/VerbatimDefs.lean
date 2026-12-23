@@ -110,7 +110,7 @@ noncomputable def cyclicTanahashiWitness (d : ℕ) : Matrix (Fin d × Fin d) (Fi
   (((d : ℝ) - 1 : ℝ) : ℂ) • cyclicDiagProj d + cyclicShiftProj d - flipOp d
 
 /-- Unnormalized explicit rational strictly-PPT entangled matrix `S_d = R_d + d^{-40 d} Y_d`
-(PROOF_v143 §2) on `ℂ^d ⊗ ℂ^d`, with closed-form fifth-root phase sum `R_d` (weight `5^{d-1}` on
+on `ℂ^d ⊗ ℂ^d`, with closed-form fifth-root phase sum `R_d` (weight `5^{d-1}` on
 diagonal axes and each unordered `{ij, ji}` pair block, plus `I_B`). -/
 noncomputable def cyclicObstructionUnnorm (d : ℕ) : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ :=
   let R_d : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ :=

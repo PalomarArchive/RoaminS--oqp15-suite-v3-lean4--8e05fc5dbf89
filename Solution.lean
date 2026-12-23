@@ -11,7 +11,7 @@ namespace OpenQuantumProblem15
 
 /-! ## Flagship Matrix-Level Theorems (OQP 15 v40–v158 Suite v3 · 10 Sealed Comparator Targets) -/
 
-/-- 1. Universal 1,600x Wider Purity Collar Beyond Gurvits–Barnum (PROOF_v158). -/
+/-- 1. Universal 1,600x Wider APPT Purity Collar Beyond Gurvits–Barnum. -/
 theorem purity_beyond_gurvits_barnum_1600x
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (ρ : Matrix (Fin N × Fin M) (Fin N × Fin M) ℂ)
@@ -22,8 +22,8 @@ theorem purity_beyond_gurvits_barnum_1600x
     IsAbsolutelySeparable ρ :=
   purity_beyond_gurvits_barnum_1600x_proof N M hN hM ρ hρ hAPPT hpur
 
-/-- 2. Sharp Universal Bound on the Sum of the Two Largest Eigenvalues of Any Block-Positive
-Operator (PROOF_v148). -/
+/-- 2. Universal Upper Bound on the Sum of the Two Largest Eigenvalues of Any Block-Positive
+Operator (Comparator checks the upper bound; any sharpness discussion is separate). -/
 theorem bp_two_largest_eig_sum_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (W : Matrix (Fin N × Fin M) (Fin N × Fin M) ℂ)
@@ -33,7 +33,7 @@ theorem bp_two_largest_eig_sum_all_dims
     (W * P).trace.re ≤ (1 + Real.sqrt 2) / 2 :=
   TwoLargestAllDims.bp_two_largest_eig_sum_all_dims_proof N M hN hM W hW hWtr P hPherm hPidem hPtr
 
-/-- 3. Universal Two-Dip Absolute Separability in All Bipartite Dimensions (PROOF_v148 & v145). -/
+/-- 3. Universal Two-Dip Absolute Separability in All Bipartite Dimensions. -/
 theorem two_dip_appt_as_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (u : ℝ) (hu : 0 < u)
@@ -50,7 +50,7 @@ theorem two_dip_appt_as_all_dims
   TwoDipAllDims.two_dip_appt_as_all_dims_proof N M hN hM u hu w hw hAPPT
 
 /-- 4. Universal Spectral Coupling Bound for Block-Positive Operators With At Most One Negative
-Eigenvalue (PROOF_v149 §1). -/
+Eigenvalue. -/
 theorem single_neg_bp_spectral_bound_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (W : Matrix (Fin N × Fin M) (Fin N × Fin M) ℂ)
@@ -67,7 +67,7 @@ theorem single_neg_bp_spectral_bound_all_dims
     N M hN hM W hW hWtr n_neg hn0 z hz hWshift hWeig P hPherm hPidem hPtr t htlo hthi
 
 /-- 5. Universal Exclusion of All Single-Negative-Eigenvalue Entanglement Witnesses on APPT States
-in All Dimensions and Arbitrary Schmidt Rank (PROOF_v149). -/
+in All Dimensions and Arbitrary Schmidt Rank. -/
 theorem single_neg_bp_nonneg_on_appt_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (W : Matrix (Fin N × Fin M) (Fin N × Fin M) ℂ) (hW : IsProductPositive W)
@@ -78,7 +78,7 @@ theorem single_neg_bp_nonneg_on_appt_all_dims
     0 ≤ (W * ρ).trace.re :=
   SingleNegAllDims.single_neg_bp_nonneg_on_appt_all_dims_proof N M hN hM W hW hOneNeg ρ hρ hAPPT
 
-/-- 6. Universal Conditional Purity Inequality in All Rectangular Dimensions (PROOF_v40 §§1–3). -/
+/-- 6. Universal Conditional Purity Inequality in All Rectangular Dimensions. -/
 theorem conditional_purity_all_dims
     (N M : ℕ) (hN : 2 ≤ N) (hM : 2 ≤ M)
     (psi : Fin N × Fin M → ℂ) (hpsi : (star psi ⬝ᵥ psi).re = 1)
@@ -96,8 +96,8 @@ theorem conditional_purity_all_dims
   CondPurityAllDims.conditional_purity_all_dims_proof
     N M hN hM psi hpsi p hp0 hp1 hschmidt Z hZherm hZpsi hZcond
 
-/-- 7. Sharp Conditional Purity Constant for the Maximally Entangled Vector in All Square Dimensions
-`d ≥ 3` (PROOF_v40 §4, yielding `11/4` at `d = 3`). -/
+/-- 7. Strengthened Conditional Purity Upper Bound for the Maximally Entangled Vector in All Square
+Dimensions `d ≥ 3` (evaluating to `11/4` at `d = 3`; upper bound only, optimality not asserted). -/
 theorem conditional_purity_max_entangled_square
     (d : ℕ) (hd : 3 ≤ d)
     (Z : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ)
@@ -110,8 +110,8 @@ theorem conditional_purity_max_entangled_square
       (((d : ℝ) + 1) / ((d : ℝ) - 1) + (d : ℝ) / ((d : ℝ) - 1) ^ 2) * (Z.trace.re) ^ 2 :=
   CondPuritySquare.conditional_purity_max_entangled_square_proof d hd Z hZherm hZpsi hZcond
 
-/-- 8. Exact Frobenius Separability Radii Around Standard Weyl–Heisenberg Bell-Basis APPT States in
-`3 × 3` (PROOF_v77 §§1 & 3). -/
+/-- 8. Uniform Frobenius Separability Lower-Bound Radii Around Standard Weyl–Heisenberg Bell-Basis
+APPT States in `3 × 3` (sharpness established at `bellSharpState3` by T9). -/
 theorem bell_basis_separable_radii_3x3
     (p : Fin 3 × Fin 3 → ℝ) (p_min : ℝ)
     (hpmin0 : 0 ≤ p_min) (hpmin : ∀ i, p_min ≤ p i)
@@ -124,7 +124,7 @@ theorem bell_basis_separable_radii_3x3
       IsSeparable (bellDiagOp3 p + E)) :=
   bell_basis_separable_radii_3x3_proof p p_min hpmin0 hpmin hK hAPPT
 
-/-- 9. Sharpness of Both Bell-Basis Radii `p_min / 3` and `p_min / √8` in `3 × 3` (PROOF_v77 §§2–3). -/
+/-- 9. Sharpness of Both Bell-Basis Radii `p_min / 3` and `p_min / √8` at `bellSharpState3` in `3 × 3`. -/
 theorem bell_basis_radii_sharp_3x3 :
     IsDensityMatrix bellSharpState3 ∧
     IsAbsolutelyPPT bellSharpState3 ∧
@@ -138,8 +138,7 @@ theorem bell_basis_radii_sharp_3x3 :
         IsDensityMatrix (bellSharpState3 + E) ∧ ¬ IsSeparable (bellSharpState3 + E)) :=
   bell_basis_radii_sharp_3x3_proof
 
-/-- 10. Universal Quadratic Strictly-PPT Entanglement Obstruction in All Square Dimensions `d ≥ 3`
-(PROOF_v143 §§1–4). -/
+/-- 10. Universal Quadratic Strictly-PPT Entanglement Obstruction in All Square Dimensions `d ≥ 3`. -/
 theorem cyclic_strict_ppt_obstruction_all_dims
     (d : ℕ) (hd : 3 ≤ d) :
     let rho := cyclicObstructionState d

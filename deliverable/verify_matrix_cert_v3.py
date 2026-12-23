@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Standalone verification & adversarial mutation suite for Mission #29 (OQP 15 Suite v3).
 
-Verifies all 10 sealed comparator declarations in lean_project/Challenge.lean via exact
-rational arithmetic and numerical matrix tests, checks Rule O9 verbatim definition mirror
-against OQP15V3/VerbatimDefs.lean, checks zero declaration overlap against v1 (14 thms)
-and v2 (10 thms), checks zero `by omega` / reserved tokens / chained Nat subtraction in
-Challenge.lean, and verifies that >= 14 guarded adversarial mutations are strictly rejected.
+Performs supplementary outside-Lean checks covering all 10 comparator declarations in
+Challenge.lean (declaration names, Rule O9 verbatim definition mirror against
+OQP15V3/VerbatimDefs.lean, zero declaration overlap against v1 and v2, zero `by omega` /
+reserved tokens / chained Nat subtraction in Challenge.lean, selected exact-rational and
+numerical witnesses, and >= 14 programmed adversarial mutations rejected). Formal proof
+verification of the universally quantified theorems is performed by Lean 4 and Comparator.
 
 Run with: python3 -IB deliverable/verify_matrix_cert_v3.py
 Copyright 2026 Romain Kocupyr <rkocupyr@gmail.com> — Apache-2.0.

@@ -266,7 +266,7 @@ theorem witness_T6_conditional_purity_all_dims :
   nlinarith only [hcs]
 
 /-- Non-vacuity witness for **T7 (`conditional_purity_max_entangled_square`)** on `ℂ³ ⊗ ℂ³`
-(`d = 3`, sharp constant `11/4`) with nontrivial rank-8 projector `Z = I - |Ω₃⟩⟨Ω₃|`. -/
+(`d = 3`, strengthened upper-bound constant `11/4`) with nontrivial rank-8 projector `Z = I - |Ω₃⟩⟨Ω₃|`. -/
 theorem witness_T7_conditional_purity_square_d3 :
     (orthProjMaxEnt 3 * orthProjMaxEnt 3).trace.re ≤
       (((3 : ℝ) + 1) / ((3 : ℝ) - 1) + (3 : ℝ) / ((3 : ℝ) - 1) ^ 2) *

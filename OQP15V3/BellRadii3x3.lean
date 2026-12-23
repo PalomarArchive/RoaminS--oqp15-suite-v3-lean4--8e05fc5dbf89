@@ -711,7 +711,7 @@ private theorem bp_normalized {n m : ℕ}
       rw [← mul_assoc, hcc, one_mul]
     exact ⟨W, c, hW, hWtr, hcpos, hVeq⟩
 
-/-- Theorem 8 (`bell_basis_separable_radii_3x3`): exact Frobenius separability radii `p_min / 3`
+/-- Theorem 8 (`bell_basis_separable_radii_3x3`): uniform Frobenius separability lower-bound radii `p_min / 3`
 (conic) and `p_min / √8` (trace-preserving) around every APPT Bell-diagonal state in `3 × 3`. -/
 theorem bell_basis_separable_radii_3x3_proof
     (p : Fin 3 × Fin 3 → ℝ) (p_min : ℝ)

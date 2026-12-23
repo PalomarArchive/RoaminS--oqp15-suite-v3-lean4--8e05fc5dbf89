@@ -11,10 +11,12 @@ open Matrix
 
 namespace OpenQuantumProblem15.CondPuritySquare
 
-/-! # Theorem 7: Sharp Conditional Purity for the Maximally Entangled Vector (`d ≥ 3`)
+/-! # Theorem 7: Strengthened Conditional Purity Upper Bound for the Maximally Entangled Vector (`d ≥ 3`)
 
-Implements `PROOF_v40.md §4` and `PROOF_v39.md §3` via our exact finite degree-(4,4) Wick design
-`OQP15V3.Wick4` (zero `MeasureTheory`). -/
+Implements the strengthened square-dimension conditional purity upper bound (from internal project
+working notes, not bundled in this repository) via our exact finite degree-(4,4) Wick design
+`OQP15V3.Wick4` (zero `MeasureTheory`). Comparator checks the upper bound only and does not assert
+optimality. -/
 
 /-- Exact degree-(3, 3) Wick pairing over the 6 permutations of `Fin 3`. -/
 theorem wick3 {ι : Type*} [Fintype ι] [DecidableEq ι] (i₀ i₁ i₂ j₀ j₁ j₂ : ι) :
